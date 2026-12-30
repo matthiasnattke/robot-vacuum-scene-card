@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Sugnwr llwch robot",
+  "Title": "Teitl",
+  "Rooms to choose from": "Ystafelloedd i ddewis ohonynt",
+  "Choose entities yourself": "Dewis endidau eich hun",
+  "Battery": "Batri",
+  "Cleaned area": "Arwynebedd a lanhawyd",
+  "Cleaning time": "Amser glanhau",
+  "Number of cleanings": "Nifer y glanhadau",
+  "Map": "Map",
+  "Wear parts": "Rhannau traul",
+  "not available": "ddim ar gael",
+  "Start cleaning": "Dechrau glanhau",
+  "Pause": "Oedi",
+  "Back to the dock": "Yn ôl i'r orsaf",
+  "Locate": "Canfod",
+  "Last cleaning: {0}": "Glanhau diwethaf: {0}",
+  "overdue": "hwyr",
+  "Filter": "Hidlydd",
+  "Main brush": "Prif frwsh",
+  "Side brush": "Brwsh ochr",
+  "Clean single rooms": "Glanhau ystafelloedd unigol"
+}

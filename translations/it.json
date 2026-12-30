@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robot aspirapolvere",
+  "Title": "Titolo",
+  "Rooms to choose from": "Stanze tra cui scegliere",
+  "Choose entities yourself": "Scegli le entità manualmente",
+  "Battery": "Batteria",
+  "Cleaned area": "Superficie pulita",
+  "Cleaning time": "Durata della pulizia",
+  "Number of cleanings": "Numero di pulizie",
+  "Map": "Mappa",
+  "Wear parts": "Parti soggette a usura",
+  "not available": "non disponibile",
+  "Start cleaning": "Avvia pulizia",
+  "Pause": "Pausa",
+  "Back to the dock": "Torna alla base",
+  "Locate": "Trova",
+  "Last cleaning: {0}": "Ultima pulizia: {0}",
+  "overdue": "scaduto",
+  "Filter": "Filtro",
+  "Main brush": "Spazzola principale",
+  "Side brush": "Spazzola laterale",
+  "Clean single rooms": "Pulisci singole stanze"
+}

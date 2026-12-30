@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Робот-пылесос",
+  "Title": "Заголовок",
+  "Rooms to choose from": "Комнаты на выбор",
+  "Choose entities yourself": "Выбрать объекты вручную",
+  "Battery": "Батарея",
+  "Cleaned area": "Убранная площадь",
+  "Cleaning time": "Время уборки",
+  "Number of cleanings": "Количество уборок",
+  "Map": "Карта",
+  "Wear parts": "Изнашиваемые детали",
+  "not available": "недоступен",
+  "Start cleaning": "Начать уборку",
+  "Pause": "Пауза",
+  "Back to the dock": "На базу",
+  "Locate": "Найти",
+  "Last cleaning: {0}": "Последняя уборка: {0}",
+  "overdue": "просрочено",
+  "Filter": "Фильтр",
+  "Main brush": "Основная щётка",
+  "Side brush": "Боковая щётка",
+  "Clean single rooms": "Убрать отдельные комнаты"
+}

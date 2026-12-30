@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "หุ่นยนต์ดูดฝุ่น",
+  "Title": "หัวเรื่อง",
+  "Rooms to choose from": "ห้องให้เลือก",
+  "Choose entities yourself": "เลือกเอนทิตีเอง",
+  "Battery": "แบตเตอรี่",
+  "Cleaned area": "พื้นที่ที่ทำความสะอาด",
+  "Cleaning time": "เวลาทำความสะอาด",
+  "Number of cleanings": "จำนวนครั้งที่ทำความสะอาด",
+  "Map": "แผนที่",
+  "Wear parts": "ชิ้นส่วนสึกหรอ",
+  "not available": "ใช้งานไม่ได้",
+  "Start cleaning": "เริ่มทำความสะอาด",
+  "Pause": "หยุดชั่วคราว",
+  "Back to the dock": "กลับแท่นชาร์จ",
+  "Locate": "ค้นหา",
+  "Last cleaning: {0}": "ทำความสะอาดล่าสุด: {0}",
+  "overdue": "เลยกำหนด",
+  "Filter": "ไส้กรอง",
+  "Main brush": "แปรงหลัก",
+  "Side brush": "แปรงข้าง",
+  "Clean single rooms": "ทำความสะอาดเฉพาะห้อง"
+}

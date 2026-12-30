@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robot penyedot debu",
+  "Title": "Judul",
+  "Rooms to choose from": "Pilihan ruangan",
+  "Choose entities yourself": "Pilih entitas sendiri",
+  "Battery": "Baterai",
+  "Cleaned area": "Area yang dibersihkan",
+  "Cleaning time": "Waktu pembersihan",
+  "Number of cleanings": "Jumlah pembersihan",
+  "Map": "Peta",
+  "Wear parts": "Suku cadang aus",
+  "not available": "tidak tersedia",
+  "Start cleaning": "Mulai membersihkan",
+  "Pause": "Jeda",
+  "Back to the dock": "Kembali ke dok",
+  "Locate": "Temukan",
+  "Last cleaning: {0}": "Pembersihan terakhir: {0}",
+  "overdue": "terlambat",
+  "Filter": "Filter",
+  "Main brush": "Sikat utama",
+  "Side brush": "Sikat samping",
+  "Clean single rooms": "Bersihkan ruangan tertentu"
+}

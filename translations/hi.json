@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "रोबोट वैक्यूम",
+  "Title": "शीर्षक",
+  "Rooms to choose from": "चुनने के लिए कमरे",
+  "Choose entities yourself": "एंटिटी स्वयं चुनें",
+  "Battery": "बैटरी",
+  "Cleaned area": "साफ़ किया गया क्षेत्र",
+  "Cleaning time": "सफ़ाई का समय",
+  "Number of cleanings": "सफ़ाइयों की संख्या",
+  "Map": "नक्शा",
+  "Wear parts": "घिसने वाले पुर्ज़े",
+  "not available": "उपलब्ध नहीं",
+  "Start cleaning": "सफ़ाई शुरू करें",
+  "Pause": "रोकें",
+  "Back to the dock": "डॉक पर वापस",
+  "Locate": "ढूँढें",
+  "Last cleaning: {0}": "पिछली सफ़ाई: {0}",
+  "overdue": "समय पार",
+  "Filter": "फ़िल्टर",
+  "Main brush": "मुख्य ब्रश",
+  "Side brush": "साइड ब्रश",
+  "Clean single rooms": "अलग-अलग कमरे साफ़ करें"
+}

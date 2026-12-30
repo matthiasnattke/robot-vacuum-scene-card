@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "שואב רובוטי",
+  "Title": "כותרת",
+  "Rooms to choose from": "חדרים לבחירה",
+  "Choose entities yourself": "בחירת ישויות ידנית",
+  "Battery": "סוללה",
+  "Cleaned area": "שטח שנוקה",
+  "Cleaning time": "זמן ניקוי",
+  "Number of cleanings": "מספר ניקויים",
+  "Map": "מפה",
+  "Wear parts": "חלקים מתכלים",
+  "not available": "לא זמין",
+  "Start cleaning": "התחלת ניקוי",
+  "Pause": "השהיה",
+  "Back to the dock": "חזרה לתחנה",
+  "Locate": "איתור",
+  "Last cleaning: {0}": "ניקוי אחרון: {0}",
+  "overdue": "באיחור",
+  "Filter": "מסנן",
+  "Main brush": "מברשת ראשית",
+  "Side brush": "מברשת צד",
+  "Clean single rooms": "ניקוי חדרים בודדים"
+}

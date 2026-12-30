@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "扫地机器人",
+  "Title": "标题",
+  "Rooms to choose from": "可选房间",
+  "Choose entities yourself": "自行选择实体",
+  "Battery": "电池",
+  "Cleaned area": "清扫面积",
+  "Cleaning time": "清扫时间",
+  "Number of cleanings": "清扫次数",
+  "Map": "地图",
+  "Wear parts": "易损件",
+  "not available": "不可用",
+  "Start cleaning": "开始清扫",
+  "Pause": "暂停",
+  "Back to the dock": "返回基站",
+  "Locate": "寻找",
+  "Last cleaning: {0}": "上次清扫：{0}",
+  "overdue": "已超期",
+  "Filter": "滤网",
+  "Main brush": "主刷",
+  "Side brush": "边刷",
+  "Clean single rooms": "清扫指定房间"
+}

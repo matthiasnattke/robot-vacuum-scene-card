@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Stëbssaugerroboter",
+  "Title": "Titel",
+  "Rooms to choose from": "Raim fir auszewielen",
+  "Choose entities yourself": "Entitéite selwer wielen",
+  "Battery": "Batterie",
+  "Cleaned area": "Gebotzte Fläch",
+  "Cleaning time": "Botzzäit",
+  "Number of cleanings": "Unzuel vun de Botzgäng",
+  "Map": "Kaart",
+  "Wear parts": "Verschläissdeeler",
+  "not available": "net disponibel",
+  "Start cleaning": "Botzen ufänken",
+  "Pause": "Paus",
+  "Back to the dock": "Zréck op d'Statioun",
+  "Locate": "Fannen",
+  "Last cleaning: {0}": "Lescht Botzen: {0}",
+  "overdue": "iwwerfälleg",
+  "Filter": "Filter",
+  "Main brush": "Haaptbiischt",
+  "Side brush": "Säitebiischt",
+  "Clean single rooms": "Eenzel Raim botzen"
+}

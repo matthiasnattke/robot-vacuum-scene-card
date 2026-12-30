@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotický vysavač",
+  "Title": "Název karty",
+  "Rooms to choose from": "Místnosti na výběr",
+  "Choose entities yourself": "Vybrat entity ručně",
+  "Battery": "Baterie",
+  "Cleaned area": "Uklizená plocha",
+  "Cleaning time": "Doba úklidu",
+  "Number of cleanings": "Počet úklidů",
+  "Map": "Mapa",
+  "Wear parts": "Opotřebitelné díly",
+  "not available": "nedostupný",
+  "Start cleaning": "Spustit úklid",
+  "Pause": "Pozastavit",
+  "Back to the dock": "Zpět do stanice",
+  "Locate": "Najít",
+  "Last cleaning: {0}": "Poslední úklid: {0}",
+  "overdue": "po termínu",
+  "Filter": "Filtr",
+  "Main brush": "Hlavní kartáč",
+  "Side brush": "Boční kartáč",
+  "Clean single rooms": "Úklid jednotlivých místností"
+}

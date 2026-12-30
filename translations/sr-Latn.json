@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robot usisivač",
+  "Title": "Naslov",
+  "Rooms to choose from": "Sobe za izbor",
+  "Choose entities yourself": "Sami izaberite entitete",
+  "Battery": "Baterija",
+  "Cleaned area": "Očišćena površina",
+  "Cleaning time": "Vreme čišćenja",
+  "Number of cleanings": "Broj čišćenja",
+  "Map": "Mapa",
+  "Wear parts": "Potrošni delovi",
+  "not available": "nije dostupno",
+  "Start cleaning": "Pokreni čišćenje",
+  "Pause": "Pauziraj",
+  "Back to the dock": "Nazad na stanicu",
+  "Locate": "Pronađi",
+  "Last cleaning: {0}": "Poslednje čišćenje: {0}",
+  "overdue": "isteklo",
+  "Filter": "Filter",
+  "Main brush": "Glavna četka",
+  "Side brush": "Bočna četka",
+  "Clean single rooms": "Čišćenje pojedinačnih soba"
+}

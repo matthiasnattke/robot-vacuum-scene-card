@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Ռոբոտ փոշեկուլ",
+  "Title": "Վերնագիր",
+  "Rooms to choose from": "Ընտրելի սենյակներ",
+  "Choose entities yourself": "Ընտրել օբյեկտները ինքնուրույն",
+  "Battery": "Մարտկոց",
+  "Cleaned area": "Մաքրված մակերես",
+  "Cleaning time": "Մաքրման տևողություն",
+  "Number of cleanings": "Մաքրումների քանակ",
+  "Map": "Քարտեզ",
+  "Wear parts": "Մաշվող մասեր",
+  "not available": "հասանելի չէ",
+  "Start cleaning": "Սկսել մաքրումը",
+  "Pause": "Դադար",
+  "Back to the dock": "Վերադառնալ կայան",
+  "Locate": "Գտնել",
+  "Last cleaning: {0}": "Վերջին մաքրումը՝ {0}",
+  "overdue": "ժամկետանց",
+  "Filter": "Զտիչ",
+  "Main brush": "Հիմնական խոզանակ",
+  "Side brush": "Կողային խոզանակ",
+  "Clean single rooms": "Մաքրել առանձին սենյակներ"
+}

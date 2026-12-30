@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Ρομποτική σκούπα",
+  "Title": "Τίτλος",
+  "Rooms to choose from": "Δωμάτια προς επιλογή",
+  "Choose entities yourself": "Επιλογή οντοτήτων χειροκίνητα",
+  "Battery": "Μπαταρία",
+  "Cleaned area": "Καθαρισμένη επιφάνεια",
+  "Cleaning time": "Χρόνος καθαρισμού",
+  "Number of cleanings": "Αριθμός καθαρισμών",
+  "Map": "Χάρτης",
+  "Wear parts": "Αναλώσιμα μέρη",
+  "not available": "μη διαθέσιμο",
+  "Start cleaning": "Έναρξη καθαρισμού",
+  "Pause": "Παύση",
+  "Back to the dock": "Πίσω στη βάση",
+  "Locate": "Εντοπισμός",
+  "Last cleaning: {0}": "Τελευταίος καθαρισμός: {0}",
+  "overdue": "εκπρόθεσμο",
+  "Filter": "Φίλτρο",
+  "Main brush": "Κύρια βούρτσα",
+  "Side brush": "Πλαϊνή βούρτσα",
+  "Clean single rooms": "Καθαρισμός μεμονωμένων δωματίων"
+}

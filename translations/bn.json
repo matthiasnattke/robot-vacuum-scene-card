@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "রোবট ভ্যাকুয়াম",
+  "Title": "শিরোনাম",
+  "Rooms to choose from": "বেছে নেওয়ার ঘর",
+  "Choose entities yourself": "নিজে এনটিটি বাছাই করুন",
+  "Battery": "ব্যাটারি",
+  "Cleaned area": "পরিষ্কার করা এলাকা",
+  "Cleaning time": "পরিষ্কারের সময়",
+  "Number of cleanings": "পরিষ্কারের সংখ্যা",
+  "Map": "মানচিত্র",
+  "Wear parts": "ক্ষয়শীল যন্ত্রাংশ",
+  "not available": "পাওয়া যাচ্ছে না",
+  "Start cleaning": "পরিষ্কার শুরু করুন",
+  "Pause": "থামান",
+  "Back to the dock": "ডকে ফিরুন",
+  "Locate": "খুঁজুন",
+  "Last cleaning: {0}": "শেষ পরিষ্কার: {0}",
+  "overdue": "মেয়াদোত্তীর্ণ",
+  "Filter": "ফিল্টার",
+  "Main brush": "প্রধান ব্রাশ",
+  "Side brush": "পাশের ব্রাশ",
+  "Clean single rooms": "আলাদা ঘর পরিষ্কার করুন"
+}

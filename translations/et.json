@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robottolmuimeja",
+  "Title": "Pealkiri",
+  "Rooms to choose from": "Valitavad ruumid",
+  "Choose entities yourself": "Vali olemid ise",
+  "Battery": "Aku",
+  "Cleaned area": "Puhastatud pind",
+  "Cleaning time": "Puhastusaeg",
+  "Number of cleanings": "Puhastuste arv",
+  "Map": "Kaart",
+  "Wear parts": "Kuluosad",
+  "not available": "pole saadaval",
+  "Start cleaning": "Alusta puhastust",
+  "Pause": "Peata",
+  "Back to the dock": "Tagasi dokki",
+  "Locate": "Leia üles",
+  "Last cleaning: {0}": "Viimane puhastus: {0}",
+  "overdue": "tähtaeg ületatud",
+  "Filter": "Filter",
+  "Main brush": "Põhihari",
+  "Side brush": "Külghari",
+  "Clean single rooms": "Puhasta üksikuid ruume"
+}

@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "المكنسة الروبوت",
+  "Title": "العنوان",
+  "Rooms to choose from": "غرف للاختيار",
+  "Choose entities yourself": "اختيار الكيانات يدويًا",
+  "Battery": "البطارية",
+  "Cleaned area": "المساحة المنظفة",
+  "Cleaning time": "مدة التنظيف",
+  "Number of cleanings": "عدد مرات التنظيف",
+  "Map": "الخريطة",
+  "Wear parts": "قطع الاستهلاك",
+  "not available": "غير متاح",
+  "Start cleaning": "بدء التنظيف",
+  "Pause": "إيقاف مؤقت",
+  "Back to the dock": "العودة إلى القاعدة",
+  "Locate": "تحديد الموقع",
+  "Last cleaning: {0}": "آخر تنظيف: {0}",
+  "overdue": "متأخر",
+  "Filter": "الفلتر",
+  "Main brush": "الفرشاة الرئيسية",
+  "Side brush": "الفرشاة الجانبية",
+  "Clean single rooms": "تنظيف غرف محددة"
+}

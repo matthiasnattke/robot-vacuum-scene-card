@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "ரோபோ வெற்றிடத் துப்புரவி",
+  "Title": "தலைப்பு",
+  "Rooms to choose from": "தேர்வுக்கான அறைகள்",
+  "Choose entities yourself": "உருப்படிகளை நீங்களே தேர்ந்தெடுக்கவும்",
+  "Battery": "பேட்டரி",
+  "Cleaned area": "சுத்தம் செய்த பரப்பு",
+  "Cleaning time": "சுத்தம் செய்யும் நேரம்",
+  "Number of cleanings": "சுத்தங்களின் எண்ணிக்கை",
+  "Map": "வரைபடம்",
+  "Wear parts": "தேயும் பாகங்கள்",
+  "not available": "கிடைக்கவில்லை",
+  "Start cleaning": "சுத்தம் செய்யத் தொடங்கு",
+  "Pause": "இடைநிறுத்து",
+  "Back to the dock": "நிலையத்திற்குத் திரும்பு",
+  "Locate": "கண்டுபிடி",
+  "Last cleaning: {0}": "கடைசிச் சுத்தம்: {0}",
+  "overdue": "காலாவதியானது",
+  "Filter": "வடிகட்டி",
+  "Main brush": "முதன்மைத் தூரிகை",
+  "Side brush": "பக்கத் தூரிகை",
+  "Clean single rooms": "தனி அறைகளைச் சுத்தம் செய்"
+}

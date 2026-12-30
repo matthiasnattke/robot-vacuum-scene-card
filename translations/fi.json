@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotti-imuri",
+  "Title": "Otsikko",
+  "Rooms to choose from": "Valittavat huoneet",
+  "Choose entities yourself": "Valitse entiteetit itse",
+  "Battery": "Akku",
+  "Cleaned area": "Siivottu pinta-ala",
+  "Cleaning time": "Siivousaika",
+  "Number of cleanings": "Siivousten määrä",
+  "Map": "Kartta",
+  "Wear parts": "Kuluvat osat",
+  "not available": "ei käytettävissä",
+  "Start cleaning": "Aloita siivous",
+  "Pause": "Keskeytä",
+  "Back to the dock": "Takaisin telakkaan",
+  "Locate": "Paikanna",
+  "Last cleaning: {0}": "Viimeisin siivous: {0}",
+  "overdue": "myöhässä",
+  "Filter": "Suodatin",
+  "Main brush": "Pääharja",
+  "Side brush": "Sivuharja",
+  "Clean single rooms": "Siivoa yksittäisiä huoneita"
+}

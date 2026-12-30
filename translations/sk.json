@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotický vysávač",
+  "Title": "Nadpis",
+  "Rooms to choose from": "Miestnosti na výber",
+  "Choose entities yourself": "Vybrať entity ručne",
+  "Battery": "Batéria",
+  "Cleaned area": "Vyčistená plocha",
+  "Cleaning time": "Čas upratovania",
+  "Number of cleanings": "Počet upratovaní",
+  "Map": "Mapa",
+  "Wear parts": "Opotrebiteľné diely",
+  "not available": "nedostupný",
+  "Start cleaning": "Spustiť upratovanie",
+  "Pause": "Pozastaviť",
+  "Back to the dock": "Späť do stanice",
+  "Locate": "Nájsť",
+  "Last cleaning: {0}": "Posledné upratovanie: {0}",
+  "overdue": "po termíne",
+  "Filter": "Filter",
+  "Main brush": "Hlavná kefa",
+  "Side brush": "Bočná kefa",
+  "Clean single rooms": "Upratať jednotlivé miestnosti"
+}

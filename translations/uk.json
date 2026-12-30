@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Робот-пилосос",
+  "Title": "Заголовок",
+  "Rooms to choose from": "Кімнати на вибір",
+  "Choose entities yourself": "Вибрати сутності вручну",
+  "Battery": "Батарея",
+  "Cleaned area": "Прибрана площа",
+  "Cleaning time": "Час прибирання",
+  "Number of cleanings": "Кількість прибирань",
+  "Map": "Карта",
+  "Wear parts": "Зношувані деталі",
+  "not available": "недоступний",
+  "Start cleaning": "Почати прибирання",
+  "Pause": "Пауза",
+  "Back to the dock": "На базу",
+  "Locate": "Знайти",
+  "Last cleaning: {0}": "Останнє прибирання: {0}",
+  "overdue": "прострочено",
+  "Filter": "Фільтр",
+  "Main brush": "Основна щітка",
+  "Side brush": "Бічна щітка",
+  "Clean single rooms": "Прибрати окремі кімнати"
+}

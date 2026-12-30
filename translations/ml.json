@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "റോബോട്ട് വാക്വം",
+  "Title": "തലക്കെട്ട്",
+  "Rooms to choose from": "തിരഞ്ഞെടുക്കാവുന്ന മുറികൾ",
+  "Choose entities yourself": "എന്റിറ്റികൾ സ്വയം തിരഞ്ഞെടുക്കുക",
+  "Battery": "ബാറ്ററി",
+  "Cleaned area": "വൃത്തിയാക്കിയ വിസ്തീർണ്ണം",
+  "Cleaning time": "വൃത്തിയാക്കൽ സമയം",
+  "Number of cleanings": "വൃത്തിയാക്കലുകളുടെ എണ്ണം",
+  "Map": "ഭൂപടം",
+  "Wear parts": "തേയ്മാന ഭാഗങ്ങൾ",
+  "not available": "ലഭ്യമല്ല",
+  "Start cleaning": "വൃത്തിയാക്കൽ തുടങ്ങുക",
+  "Pause": "താൽക്കാലികമായി നിർത്തുക",
+  "Back to the dock": "ഡോക്കിലേക്ക് മടങ്ങുക",
+  "Locate": "കണ്ടെത്തുക",
+  "Last cleaning: {0}": "അവസാന വൃത്തിയാക്കൽ: {0}",
+  "overdue": "കാലാവധി കഴിഞ്ഞു",
+  "Filter": "ഫിൽട്ടർ",
+  "Main brush": "പ്രധാന ബ്രഷ്",
+  "Side brush": "വശത്തെ ബ്രഷ്",
+  "Clean single rooms": "ഒറ്റ മുറികൾ വൃത്തിയാക്കുക"
+}

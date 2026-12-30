@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotputekļsūcējs",
+  "Title": "Virsraksts",
+  "Rooms to choose from": "Izvēlei pieejamās telpas",
+  "Choose entities yourself": "Izvēlēties entītijas pašam",
+  "Battery": "Baterija",
+  "Cleaned area": "Iztīrītā platība",
+  "Cleaning time": "Tīrīšanas laiks",
+  "Number of cleanings": "Tīrīšanas reižu skaits",
+  "Map": "Karte",
+  "Wear parts": "Dilstošās detaļas",
+  "not available": "nav pieejams",
+  "Start cleaning": "Sākt tīrīšanu",
+  "Pause": "Pauze",
+  "Back to the dock": "Atpakaļ uz staciju",
+  "Locate": "Atrast",
+  "Last cleaning: {0}": "Pēdējā tīrīšana: {0}",
+  "overdue": "nokavēts",
+  "Filter": "Filtrs",
+  "Main brush": "Galvenā birste",
+  "Side brush": "Sānu birste",
+  "Clean single rooms": "Tīrīt atsevišķas telpas"
+}

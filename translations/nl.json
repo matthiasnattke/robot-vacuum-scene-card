@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotstofzuiger",
+  "Title": "Titel",
+  "Rooms to choose from": "Kamers om uit te kiezen",
+  "Choose entities yourself": "Zelf entiteiten kiezen",
+  "Battery": "Batterij",
+  "Cleaned area": "Schoongemaakt oppervlak",
+  "Cleaning time": "Schoonmaaktijd",
+  "Number of cleanings": "Aantal schoonmaakbeurten",
+  "Map": "Kaart",
+  "Wear parts": "Slijtdelen",
+  "not available": "niet beschikbaar",
+  "Start cleaning": "Schoonmaken starten",
+  "Pause": "Pauzeren",
+  "Back to the dock": "Terug naar het dock",
+  "Locate": "Zoeken",
+  "Last cleaning: {0}": "Laatste schoonmaak: {0}",
+  "overdue": "te laat",
+  "Filter": "Filter",
+  "Main brush": "Hoofdborstel",
+  "Side brush": "Zijborstel",
+  "Clean single rooms": "Losse kamers schoonmaken"
+}

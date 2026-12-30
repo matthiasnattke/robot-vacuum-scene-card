@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "روبوٹ ویکیوم",
+  "Title": "عنوان",
+  "Rooms to choose from": "منتخب کرنے کے لیے کمرے",
+  "Choose entities yourself": "اینٹٹیاں خود چنیں",
+  "Battery": "بیٹری",
+  "Cleaned area": "صاف کیا گیا رقبہ",
+  "Cleaning time": "صفائی کا وقت",
+  "Number of cleanings": "صفائیوں کی تعداد",
+  "Map": "نقشہ",
+  "Wear parts": "گھسنے والے پرزے",
+  "not available": "دستیاب نہیں",
+  "Start cleaning": "صفائی شروع کریں",
+  "Pause": "روکیں",
+  "Back to the dock": "ڈاک پر واپس",
+  "Locate": "تلاش کریں",
+  "Last cleaning: {0}": "آخری صفائی: {0}",
+  "overdue": "میعاد گزر گئی",
+  "Filter": "فلٹر",
+  "Main brush": "مرکزی برش",
+  "Side brush": "سائیڈ برش",
+  "Clean single rooms": "الگ الگ کمرے صاف کریں"
+}

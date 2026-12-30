@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotstofsûger",
+  "Title": "Titel",
+  "Rooms to choose from": "Keamers om út te kiezen",
+  "Choose entities yourself": "Sels entiteiten kieze",
+  "Battery": "Batterij",
+  "Cleaned area": "Skjinmakke oerflak",
+  "Cleaning time": "Skjinmaaktiid",
+  "Number of cleanings": "Tal skjinmakbeurten",
+  "Map": "Kaart",
+  "Wear parts": "Slyt-ûnderdielen",
+  "not available": "net beskikber",
+  "Start cleaning": "Skjinmeitsjen begjinne",
+  "Pause": "Skoft",
+  "Back to the dock": "Werom nei it dok",
+  "Locate": "Fine",
+  "Last cleaning: {0}": "Lêste skjinmakbeurt: {0}",
+  "overdue": "te let",
+  "Filter": "Filter",
+  "Main brush": "Haadboarstel",
+  "Side brush": "Sydboarstel",
+  "Clean single rooms": "Losse keamers skjinmeitsje"
+}

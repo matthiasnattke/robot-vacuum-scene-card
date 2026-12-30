@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Прахосмукачка робот",
+  "Title": "Заглавие",
+  "Rooms to choose from": "Стаи за избор",
+  "Choose entities yourself": "Самостоятелен избор на обекти",
+  "Battery": "Батерия",
+  "Cleaned area": "Почистена площ",
+  "Cleaning time": "Време за почистване",
+  "Number of cleanings": "Брой почиствания",
+  "Map": "Карта",
+  "Wear parts": "Износващи се части",
+  "not available": "недостъпно",
+  "Start cleaning": "Започни почистване",
+  "Pause": "Пауза",
+  "Back to the dock": "Към станцията",
+  "Locate": "Намери",
+  "Last cleaning: {0}": "Последно почистване: {0}",
+  "overdue": "просрочено",
+  "Filter": "Филтър",
+  "Main brush": "Основна четка",
+  "Side brush": "Странична четка",
+  "Clean single rooms": "Почистване на отделни стаи"
+}

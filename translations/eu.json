@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Xurgagailu robota",
+  "Title": "Izenburua",
+  "Rooms to choose from": "Aukeratzeko gelak",
+  "Choose entities yourself": "Aukeratu entitateak eskuz",
+  "Battery": "Bateria",
+  "Cleaned area": "Garbitutako azalera",
+  "Cleaning time": "Garbiketa-denbora",
+  "Number of cleanings": "Garbiketa kopurua",
+  "Map": "Mapa",
+  "Wear parts": "Higatzen diren piezak",
+  "not available": "ez dago erabilgarri",
+  "Start cleaning": "Hasi garbitzen",
+  "Pause": "Pausatu",
+  "Back to the dock": "Itzuli oinarrira",
+  "Locate": "Aurkitu",
+  "Last cleaning: {0}": "Azken garbiketa: {0}",
+  "overdue": "iraungita",
+  "Filter": "Iragazkia",
+  "Main brush": "Eskuila nagusia",
+  "Side brush": "Alboko eskuila",
+  "Clean single rooms": "Garbitu gela solteak"
+}

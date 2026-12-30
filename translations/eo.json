@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robota polvosuĉilo",
+  "Title": "Titolo",
+  "Rooms to choose from": "Elekteblaj ĉambroj",
+  "Choose entities yourself": "Elekti entojn mem",
+  "Battery": "Baterio",
+  "Cleaned area": "Purigita areo",
+  "Cleaning time": "Purigotempo",
+  "Number of cleanings": "Nombro de purigoj",
+  "Map": "Mapo",
+  "Wear parts": "Eluziĝantaj partoj",
+  "not available": "ne disponebla",
+  "Start cleaning": "Ekpurigi",
+  "Pause": "Paŭzigi",
+  "Back to the dock": "Reen al la stacio",
+  "Locate": "Trovi",
+  "Last cleaning: {0}": "Lasta purigo: {0}",
+  "overdue": "malfrua",
+  "Filter": "Filtrilo",
+  "Main brush": "Ĉefa broso",
+  "Side brush": "Flanka broso",
+  "Clean single rooms": "Purigi unuopajn ĉambrojn"
+}

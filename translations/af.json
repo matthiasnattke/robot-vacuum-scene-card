@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotstofsuier",
+  "Title": "Titel",
+  "Rooms to choose from": "Kamers om uit te kies",
+  "Choose entities yourself": "Kies entiteite self",
+  "Battery": "Battery",
+  "Cleaned area": "Skoongemaakte oppervlak",
+  "Cleaning time": "Skoonmaaktyd",
+  "Number of cleanings": "Aantal skoonmaakbeurte",
+  "Map": "Kaart",
+  "Wear parts": "Slytasiedele",
+  "not available": "nie beskikbaar nie",
+  "Start cleaning": "Begin skoonmaak",
+  "Pause": "Onderbreek",
+  "Back to the dock": "Terug na die laaistasie",
+  "Locate": "Vind",
+  "Last cleaning: {0}": "Laaste skoonmaak: {0}",
+  "overdue": "agterstallig",
+  "Filter": "Filter",
+  "Main brush": "Hoofborsel",
+  "Side brush": "Syborsel",
+  "Clean single rooms": "Maak enkele kamers skoon"
+}

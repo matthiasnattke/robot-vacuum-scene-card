@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotporszívó",
+  "Title": "Cím",
+  "Rooms to choose from": "Választható szobák",
+  "Choose entities yourself": "Entitások kézi kiválasztása",
+  "Battery": "Elem",
+  "Cleaned area": "Takarított terület",
+  "Cleaning time": "Takarítási idő",
+  "Number of cleanings": "Takarítások száma",
+  "Map": "Térkép",
+  "Wear parts": "Kopó alkatrészek",
+  "not available": "nem érhető el",
+  "Start cleaning": "Takarítás indítása",
+  "Pause": "Szünet",
+  "Back to the dock": "Vissza a dokkolóra",
+  "Locate": "Megkeresés",
+  "Last cleaning: {0}": "Utolsó takarítás: {0}",
+  "overdue": "lejárt",
+  "Filter": "Szűrő",
+  "Main brush": "Főkefe",
+  "Side brush": "Oldalkefe",
+  "Clean single rooms": "Egyes szobák takarítása"
+}

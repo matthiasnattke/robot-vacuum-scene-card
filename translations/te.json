@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "రోబోట్ వాక్యూమ్",
+  "Title": "శీర్షిక",
+  "Rooms to choose from": "ఎంచుకోదగిన గదులు",
+  "Choose entities yourself": "ఎంటిటీలను మీరే ఎంచుకోండి",
+  "Battery": "బ్యాటరీ",
+  "Cleaned area": "శుభ్రం చేసిన విస్తీర్ణం",
+  "Cleaning time": "శుభ్రపరచే సమయం",
+  "Number of cleanings": "శుభ్రపరచిన సంఖ్య",
+  "Map": "మ్యాప్",
+  "Wear parts": "అరిగే భాగాలు",
+  "not available": "అందుబాటులో లేదు",
+  "Start cleaning": "శుభ్రపరచడం ప్రారంభించు",
+  "Pause": "విరామం",
+  "Back to the dock": "డాక్‌కు తిరిగి",
+  "Locate": "కనుగొను",
+  "Last cleaning: {0}": "చివరి శుభ్రత: {0}",
+  "overdue": "గడువు మించింది",
+  "Filter": "ఫిల్టర్",
+  "Main brush": "ప్రధాన బ్రష్",
+  "Side brush": "పక్క బ్రష్",
+  "Clean single rooms": "ఒక్కో గదిని శుభ్రం చేయి"
+}

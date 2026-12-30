@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robot aspirador",
+  "Title": "Títol",
+  "Rooms to choose from": "Habitacions per triar",
+  "Choose entities yourself": "Tria les entitats manualment",
+  "Battery": "Bateria",
+  "Cleaned area": "Superfície netejada",
+  "Cleaning time": "Temps de neteja",
+  "Number of cleanings": "Nombre de neteges",
+  "Map": "Mapa",
+  "Wear parts": "Peces de desgast",
+  "not available": "no disponible",
+  "Start cleaning": "Inicia la neteja",
+  "Pause": "Pausa",
+  "Back to the dock": "Torna a la base",
+  "Locate": "Localitza",
+  "Last cleaning: {0}": "Última neteja: {0}",
+  "overdue": "vençut",
+  "Filter": "Filtre",
+  "Main brush": "Raspall principal",
+  "Side brush": "Raspall lateral",
+  "Clean single rooms": "Neteja habitacions concretes"
+}

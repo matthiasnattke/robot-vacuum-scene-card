@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotdammsugare",
+  "Title": "Titel",
+  "Rooms to choose from": "Rum att välja mellan",
+  "Choose entities yourself": "Välj entiteter själv",
+  "Battery": "Batteri",
+  "Cleaned area": "Städad yta",
+  "Cleaning time": "Städtid",
+  "Number of cleanings": "Antal städningar",
+  "Map": "Karta",
+  "Wear parts": "Slitdelar",
+  "not available": "inte tillgänglig",
+  "Start cleaning": "Starta städning",
+  "Pause": "Pausa",
+  "Back to the dock": "Tillbaka till dockan",
+  "Locate": "Hitta",
+  "Last cleaning: {0}": "Senaste städning: {0}",
+  "overdue": "försenad",
+  "Filter": "Filter",
+  "Main brush": "Huvudborste",
+  "Side brush": "Sidoborste",
+  "Clean single rooms": "Städa enskilda rum"
+}

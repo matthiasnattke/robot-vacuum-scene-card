@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "ロボット掃除機",
+  "Title": "タイトル",
+  "Rooms to choose from": "選択できる部屋",
+  "Choose entities yourself": "エンティティを自分で選ぶ",
+  "Battery": "電池",
+  "Cleaned area": "清掃面積",
+  "Cleaning time": "清掃時間",
+  "Number of cleanings": "清掃回数",
+  "Map": "地図",
+  "Wear parts": "消耗部品",
+  "not available": "利用できません",
+  "Start cleaning": "清掃を開始",
+  "Pause": "一時停止",
+  "Back to the dock": "ドックに戻る",
+  "Locate": "探す",
+  "Last cleaning: {0}": "前回の清掃：{0}",
+  "overdue": "交換時期超過",
+  "Filter": "フィルター",
+  "Main brush": "メインブラシ",
+  "Side brush": "サイドブラシ",
+  "Clean single rooms": "部屋を選んで清掃"
+}

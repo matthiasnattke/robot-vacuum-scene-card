@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotstøvsuger",
+  "Title": "Tittel",
+  "Rooms to choose from": "Rom å velge mellom",
+  "Choose entities yourself": "Velg entiteter selv",
+  "Battery": "Batteri",
+  "Cleaned area": "Rengjort areal",
+  "Cleaning time": "Rengjøringstid",
+  "Number of cleanings": "Antall rengjøringer",
+  "Map": "Kart",
+  "Wear parts": "Slitedeler",
+  "not available": "ikke tilgjengelig",
+  "Start cleaning": "Start rengjøring",
+  "Pause": "Pause",
+  "Back to the dock": "Tilbake til dokken",
+  "Locate": "Finn",
+  "Last cleaning: {0}": "Siste rengjøring: {0}",
+  "overdue": "forfalt",
+  "Filter": "Filter",
+  "Main brush": "Hovedbørste",
+  "Side brush": "Sidebørste",
+  "Clean single rooms": "Rengjør enkelte rom"
+}

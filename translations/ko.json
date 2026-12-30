@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "로봇 청소기",
+  "Title": "제목",
+  "Rooms to choose from": "선택할 수 있는 방",
+  "Choose entities yourself": "엔티티 직접 선택",
+  "Battery": "배터리",
+  "Cleaned area": "청소 면적",
+  "Cleaning time": "청소 시간",
+  "Number of cleanings": "청소 횟수",
+  "Map": "지도",
+  "Wear parts": "소모 부품",
+  "not available": "사용할 수 없음",
+  "Start cleaning": "청소 시작",
+  "Pause": "일시 중지",
+  "Back to the dock": "스테이션으로 복귀",
+  "Locate": "찾기",
+  "Last cleaning: {0}": "마지막 청소: {0}",
+  "overdue": "교체 시기 지남",
+  "Filter": "필터",
+  "Main brush": "메인 브러시",
+  "Side brush": "사이드 브러시",
+  "Clean single rooms": "방 골라서 청소"
+}

@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robotas siurblys",
+  "Title": "Pavadinimo eilutė",
+  "Rooms to choose from": "Pasirenkami kambariai",
+  "Choose entities yourself": "Pasirinkti objektus patiems",
+  "Battery": "Baterija",
+  "Cleaned area": "Išvalytas plotas",
+  "Cleaning time": "Valymo trukmė",
+  "Number of cleanings": "Valymų skaičius",
+  "Map": "Žemėlapis",
+  "Wear parts": "Susidėvinčios dalys",
+  "not available": "nepasiekiamas",
+  "Start cleaning": "Pradėti valymą",
+  "Pause": "Pristabdyti",
+  "Back to the dock": "Grįžti į stotelę",
+  "Locate": "Rasti",
+  "Last cleaning: {0}": "Paskutinis valymas: {0}",
+  "overdue": "vėluoja",
+  "Filter": "Filtras",
+  "Main brush": "Pagrindinis šepetys",
+  "Side brush": "Šoninis šepetys",
+  "Clean single rooms": "Valyti atskirus kambarius"
+}

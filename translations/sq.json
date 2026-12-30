@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Fshesë robotike",
+  "Title": "Titulli",
+  "Rooms to choose from": "Dhomat për të zgjedhur",
+  "Choose entities yourself": "Zgjidhni vetë entitetet",
+  "Battery": "Bateria",
+  "Cleaned area": "Sipërfaqja e pastruar",
+  "Cleaning time": "Koha e pastrimit",
+  "Number of cleanings": "Numri i pastrimeve",
+  "Map": "Harta",
+  "Wear parts": "Pjesët që konsumohen",
+  "not available": "i padisponueshëm",
+  "Start cleaning": "Nis pastrimin",
+  "Pause": "Pauzë",
+  "Back to the dock": "Kthehu në stacion",
+  "Locate": "Gjej",
+  "Last cleaning: {0}": "Pastrimi i fundit: {0}",
+  "overdue": "i vonuar",
+  "Filter": "Filtri",
+  "Main brush": "Furça kryesore",
+  "Side brush": "Furça anësore",
+  "Clean single rooms": "Pastro dhoma të veçanta"
+}

@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Folúsghlantóir róbait",
+  "Title": "Teideal",
+  "Rooms to choose from": "Seomraí le roghnú",
+  "Choose entities yourself": "Roghnaigh aonáin tú féin",
+  "Battery": "Ceallra",
+  "Cleaned area": "Achar glanta",
+  "Cleaning time": "Am glantacháin",
+  "Number of cleanings": "Líon na nglantachán",
+  "Map": "Léarscáil",
+  "Wear parts": "Páirteanna caithimh",
+  "not available": "níl ar fáil",
+  "Start cleaning": "Tosaigh ag glanadh",
+  "Pause": "Cuir ar sos",
+  "Back to the dock": "Ar ais chuig an duga",
+  "Locate": "Aimsigh",
+  "Last cleaning: {0}": "Glanadh deireanach: {0}",
+  "overdue": "thar am",
+  "Filter": "Scagaire",
+  "Main brush": "Príomhscuab",
+  "Side brush": "Taobhscuab",
+  "Clean single rooms": "Glan seomraí aonair"
+}

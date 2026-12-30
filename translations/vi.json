@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robot hút bụi",
+  "Title": "Tiêu đề",
+  "Rooms to choose from": "Các phòng để chọn",
+  "Choose entities yourself": "Tự chọn thực thể",
+  "Battery": "Pin",
+  "Cleaned area": "Diện tích đã dọn",
+  "Cleaning time": "Thời gian dọn",
+  "Number of cleanings": "Số lần dọn",
+  "Map": "Bản đồ",
+  "Wear parts": "Bộ phận hao mòn",
+  "not available": "không khả dụng",
+  "Start cleaning": "Bắt đầu dọn",
+  "Pause": "Tạm dừng",
+  "Back to the dock": "Về trạm sạc",
+  "Locate": "Tìm",
+  "Last cleaning: {0}": "Lần dọn gần nhất: {0}",
+  "overdue": "quá hạn",
+  "Filter": "Bộ lọc",
+  "Main brush": "Chổi chính",
+  "Side brush": "Chổi cạnh",
+  "Clean single rooms": "Dọn từng phòng"
+}

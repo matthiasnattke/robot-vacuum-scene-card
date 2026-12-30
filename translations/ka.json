@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "რობოტი მტვერსასრუტი",
+  "Title": "სათაური",
+  "Rooms to choose from": "ასარჩევი ოთახები",
+  "Choose entities yourself": "ობიექტების ხელით არჩევა",
+  "Battery": "ბატარეა",
+  "Cleaned area": "დასუფთავებული ფართობი",
+  "Cleaning time": "დასუფთავების დრო",
+  "Number of cleanings": "დასუფთავებების რაოდენობა",
+  "Map": "რუკა",
+  "Wear parts": "ცვეთადი ნაწილები",
+  "not available": "მიუწვდომელია",
+  "Start cleaning": "დასუფთავების დაწყება",
+  "Pause": "პაუზა",
+  "Back to the dock": "სადგურზე დაბრუნება",
+  "Locate": "პოვნა",
+  "Last cleaning: {0}": "ბოლო დასუფთავება: {0}",
+  "overdue": "ვადაგადაცილებული",
+  "Filter": "ფილტრი",
+  "Main brush": "მთავარი ჯაგრისი",
+  "Side brush": "გვერდითი ჯაგრისი",
+  "Clean single rooms": "ცალკეული ოთახების დასუფთავება"
+}

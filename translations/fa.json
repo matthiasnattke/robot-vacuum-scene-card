@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "جاروبرقی رباتیک",
+  "Title": "عنوان",
+  "Rooms to choose from": "اتاق‌های قابل انتخاب",
+  "Choose entities yourself": "انتخاب دستی موجودیت‌ها",
+  "Battery": "باتری",
+  "Cleaned area": "مساحت تمیزشده",
+  "Cleaning time": "زمان نظافت",
+  "Number of cleanings": "تعداد نظافت‌ها",
+  "Map": "نقشه",
+  "Wear parts": "قطعات مصرفی",
+  "not available": "در دسترس نیست",
+  "Start cleaning": "شروع نظافت",
+  "Pause": "مکث",
+  "Back to the dock": "بازگشت به پایگاه",
+  "Locate": "یافتن",
+  "Last cleaning: {0}": "آخرین نظافت: {0}",
+  "overdue": "موعد گذشته",
+  "Filter": "فیلتر",
+  "Main brush": "برس اصلی",
+  "Side brush": "برس کناری",
+  "Clean single rooms": "نظافت اتاق‌های جداگانه"
+}

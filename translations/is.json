@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Ryksuguvélmenni",
+  "Title": "Titill",
+  "Rooms to choose from": "Herbergi til að velja úr",
+  "Choose entities yourself": "Velja einingar handvirkt",
+  "Battery": "Rafhlaða",
+  "Cleaned area": "Þrifið svæði",
+  "Cleaning time": "Þriftími",
+  "Number of cleanings": "Fjöldi þrifa",
+  "Map": "Kort",
+  "Wear parts": "Slithlutir",
+  "not available": "ekki tiltækt",
+  "Start cleaning": "Hefja þrif",
+  "Pause": "Hlé",
+  "Back to the dock": "Til baka í hleðslustöð",
+  "Locate": "Finna",
+  "Last cleaning: {0}": "Síðustu þrif: {0}",
+  "overdue": "komið fram yfir",
+  "Filter": "Sía",
+  "Main brush": "Aðalbursti",
+  "Side brush": "Hliðarbursti",
+  "Clean single rooms": "Þrífa einstök herbergi"
+}

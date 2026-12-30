@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Robot süpürge",
+  "Title": "Başlık",
+  "Rooms to choose from": "Seçilebilecek odalar",
+  "Choose entities yourself": "Varlıkları kendiniz seçin",
+  "Battery": "Pil",
+  "Cleaned area": "Temizlenen alan",
+  "Cleaning time": "Temizlik süresi",
+  "Number of cleanings": "Temizlik sayısı",
+  "Map": "Harita",
+  "Wear parts": "Aşınan parçalar",
+  "not available": "kullanılamıyor",
+  "Start cleaning": "Temizliği başlat",
+  "Pause": "Duraklat",
+  "Back to the dock": "İstasyona dön",
+  "Locate": "Bul",
+  "Last cleaning: {0}": "Son temizlik: {0}",
+  "overdue": "süresi geçti",
+  "Filter": "Filtre",
+  "Main brush": "Ana fırça",
+  "Side brush": "Yan fırça",
+  "Clean single rooms": "Tek tek odaları temizle"
+}

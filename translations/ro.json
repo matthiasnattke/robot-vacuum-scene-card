@@ -1,0 +1,23 @@
+{
+  "Robot vacuum": "Aspirator robot",
+  "Title": "Titlu",
+  "Rooms to choose from": "Camere de ales",
+  "Choose entities yourself": "Alege entitățile manual",
+  "Battery": "Baterie",
+  "Cleaned area": "Suprafață curățată",
+  "Cleaning time": "Durata curățării",
+  "Number of cleanings": "Număr de curățări",
+  "Map": "Hartă",
+  "Wear parts": "Piese de uzură",
+  "not available": "indisponibil",
+  "Start cleaning": "Pornește curățarea",
+  "Pause": "Pauză",
+  "Back to the dock": "Înapoi la stație",
+  "Locate": "Localizează",
+  "Last cleaning: {0}": "Ultima curățare: {0}",
+  "overdue": "depășit",
+  "Filter": "Filtru",
+  "Main brush": "Perie principală",
+  "Side brush": "Perie laterală",
+  "Clean single rooms": "Curăță anumite camere"
+}
